@@ -1,0 +1,2762 @@
+﻿**********************
+Windows PowerShell transcript start
+Start time: 20261231165135
+Username: DESKTOP-2U4V6VN\ATZ COMPUTERS
+RunAs User: DESKTOP-2U4V6VN\ATZ COMPUTERS
+Configuration Name: 
+Machine: DESKTOP-2U4V6VN (Microsoft Windows NT 10.0.19045.0)
+Host Application: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -noexit -command try { . "c:\Users\ATZ COMPUTERS\AppData\Local\Programs\Microsoft VS Code\5333c1dd67\resources\app\out\vs\workbench\contrib\terminal\common\scripts\shellIntegration.ps1" } catch {}
+Process ID: 4052
+PSVersion: 5.1.19041.6456
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.19041.6456
+BuildVersion: 10.0.19041.6456
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+Transcript started, output file is C:\Users\ATZ COMPUTERS\Desktop\CareerBridge\CAREERBRIDGE_PROJECT_REPORT.txt
+]633;D;0]633;A]633;P;Cwd=C:\x5cUsers\x5cATZ COMPUTERS\x5cDesktop\x5cCareerBridge;e45a866f-465b-410a-be63-45a8617c735cPS C:\Users\ATZ COMPUTERS\Desktop\CareerBridge> ]633;B
+]633;D]633;A]633;P;Cwd=C:\x5cUsers\x5cATZ COMPUTERS\x5cDesktop\x5cCareerBridge;e45a866f-465b-410a-be63-45a8617c735cPS C:\Users\ATZ COMPUTERS\Desktop\CareerBridge> ]633;B
+PS>Write-Host "`n========== PROJECT STRUCTURE =========="
+
+========== PROJECT STRUCTURE ==========
+]633;D;0]633;A]633;P;Cwd=C:\x5cUsers\x5cATZ COMPUTERS\x5cDesktop\x5cCareerBridge;e45a866f-465b-410a-be63-45a8617c735cPS C:\Users\ATZ COMPUTERS\Desktop\CareerBridge> ]633;B
+PS>Get-ChildItem -Recurse -File |
+Where-Object {
+    $_.FullName -notmatch '\\(node_modules|dist|\.git)\\' -and
+    $_.Name -ne "CAREERBRIDGE_PROJECT_REPORT.txt"
+} |
+Select-Object -ExpandProperty FullName
+C:\Users\ATZ COMPUTERS\Desktop\CareerBridge\.gitignore
+C:\Users\ATZ COMPUTERS\Desktop\CareerBridge\.oxlintrc.json
+C:\Users\ATZ COMPUTERS\Desktop\CareerBridge\index.html
+C:\Users\ATZ COMPUTERS\Desktop\CareerBridge\package-lock.json
+C:\Users\ATZ COMPUTERS\Desktop\CareerBridge\package.json
+C:\Users\ATZ COMPUTERS\Desktop\CareerBridge\README.md
+C:\Users\ATZ COMPUTERS\Desktop\CareerBridge\vite.config.js
+C:\Users\ATZ COMPUTERS\Desktop\CareerBridge\public\favicon.svg
+C:\Users\ATZ COMPUTERS\Desktop\CareerBridge\public\icons.svg
+C:\Users\ATZ COMPUTERS\Desktop\CareerBridge\src\App.css
+C:\Users\ATZ COMPUTERS\Desktop\CareerBridge\src\App.jsx
+C:\Users\ATZ COMPUTERS\Desktop\CareerBridge\src\index.css
+C:\Users\ATZ COMPUTERS\Desktop\CareerBridge\src\main.jsx
+C:\Users\ATZ COMPUTERS\Desktop\CareerBridge\src\assets\hero.png
+C:\Users\ATZ COMPUTERS\Desktop\CareerBridge\src\assets\react.svg
+C:\Users\ATZ COMPUTERS\Desktop\CareerBridge\src\assets\vite.svg
+C:\Users\ATZ COMPUTERS\Desktop\CareerBridge\src\data\jobs.js
+]633;D;0]633;A]633;P;Cwd=C:\x5cUsers\x5cATZ COMPUTERS\x5cDesktop\x5cCareerBridge;e45a866f-465b-410a-be63-45a8617c735cPS C:\Users\ATZ COMPUTERS\Desktop\CareerBridge> ]633;B
+]633;D]633;A]633;P;Cwd=C:\x5cUsers\x5cATZ COMPUTERS\x5cDesktop\x5cCareerBridge;e45a866f-465b-410a-be63-45a8617c735cPS C:\Users\ATZ COMPUTERS\Desktop\CareerBridge> ]633;B
+PS>Write-Host "`n========== PACKAGE.JSON =========="
+
+========== PACKAGE.JSON ==========
+]633;D;0]633;A]633;P;Cwd=C:\x5cUsers\x5cATZ COMPUTERS\x5cDesktop\x5cCareerBridge;e45a866f-465b-410a-be63-45a8617c735cPS C:\Users\ATZ COMPUTERS\Desktop\CareerBridge> ]633;B
+PS>Get-Content package.json
+{
+  "name": "careerbridge",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "lint": "oxlint",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-router-dom": "^7.18.8"
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/devtools": "^0.9.2",
+    "@vitejs/devtools-rolldown": "^0.9.2",
+    "@vitejs/devtools-vite": "^0.9.2",
+    "@vitejs/plugin-react": "^6.3.1",
+    "oxlint": "^1.98.0",
+    "vite": "^8.4.5"
+  }
+}
+]633;D;0]633;A]633;P;Cwd=C:\x5cUsers\x5cATZ COMPUTERS\x5cDesktop\x5cCareerBridge;e45a866f-465b-410a-be63-45a8617c735cPS C:\Users\ATZ COMPUTERS\Desktop\CareerBridge> ]633;B
+]633;D]633;A]633;P;Cwd=C:\x5cUsers\x5cATZ COMPUTERS\x5cDesktop\x5cCareerBridge;e45a866f-465b-410a-be63-45a8617c735cPS C:\Users\ATZ COMPUTERS\Desktop\CareerBridge> ]633;B
+PS>Write-Host "`n========== SOURCE FILES =========="
+
+========== SOURCE FILES ==========
+]633;D;0]633;A]633;P;Cwd=C:\x5cUsers\x5cATZ COMPUTERS\x5cDesktop\x5cCareerBridge;e45a866f-465b-410a-be63-45a8617c735cPS C:\Users\ATZ COMPUTERS\Desktop\CareerBridge> ]633;B
+PS>$sourceFiles = Get-ChildItem src -Recurse -File |
+Where-Object {
+    $_.Extension -in @(".js", ".jsx", ".ts", ".tsx", ".css", ".json")
+}
+]633;D;0]633;A]633;P;Cwd=C:\x5cUsers\x5cATZ COMPUTERS\x5cDesktop\x5cCareerBridge;e45a866f-465b-410a-be63-45a8617c735cPS C:\Users\ATZ COMPUTERS\Desktop\CareerBridge> ]633;B
+]633;D]633;A]633;P;Cwd=C:\x5cUsers\x5cATZ COMPUTERS\x5cDesktop\x5cCareerBridge;e45a866f-465b-410a-be63-45a8617c735cPS C:\Users\ATZ COMPUTERS\Desktop\CareerBridge> ]633;B
+PS>foreach ($file in $sourceFiles) {
+    Write-Host "`n========== FILE: $($file.FullName) =========="
+    Get-Content $file.FullName
+}
+
+========== FILE: C:\Users\ATZ COMPUTERS\Desktop\CareerBridge\src\App.css ==========
+
+.app {
+  min-height: 100vh;
+  overflow: clip;
+  color: var(--text);
+  background: #ffffff;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* NAVIGATION */
+
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  width: 100%;
+  background: rgba(255, 255, 255, 0.97);
+  border-bottom: 1px solid var(--border);
+  box-shadow: 0 4px 18px rgba(18, 40, 75, 0.04);
+  backdrop-filter: blur(14px);
+}
+
+.navbar-main {
+  width: min(1240px, 90%);
+  min-height: 76px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 28px;
+}
+
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  flex-shrink: 0;
+  text-decoration: none;
+}
+
+.brand-mark {
+  width: 39px;
+  height: 39px;
+  display: grid;
+  place-items: center;
+  border-radius: 10px;
+  background: var(--blue);
+  color: white;
+  font-family: 'Manrope', sans-serif;
+  font-size: 21px;
+  font-weight: 800;
+}
+
+.brand-name {
+  color: var(--navy);
+  font-family: 'Manrope', sans-serif;
+  font-size: 21px;
+  font-weight: 800;
+  letter-spacing: -1px;
+}
+
+.brand-name span {
+  color: var(--blue);
+}
+
+.nav-search {
+  flex: 1;
+  max-width: 430px;
+  height: 43px;
+  display: flex;
+  align-items: center;
+  border: 1px solid #dfe6f0;
+  border-radius: 8px;
+  background: #f8faff;
+  overflow: hidden;
+}
+
+.nav-search:focus-within {
+  border-color: var(--blue);
+  box-shadow: 0 0 0 3px rgba(36, 87, 214, 0.08);
+}
+
+.nav-search input {
+  width: 100%;
+  min-width: 0;
+  height: 100%;
+  padding: 0 13px;
+  border: none;
+  outline: none;
+  color: var(--navy);
+  background: transparent;
+  font-size: 12px;
+}
+
+.nav-search button {
+  height: 100%;
+  padding: 0 17px;
+  border: none;
+  color: white;
+  background: var(--blue);
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.nav-search button:hover {
+  background: var(--blue-dark);
+}
+
+.nav-actions {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  flex-shrink: 0;
+}
+
+.saved-nav-button {
+  padding: 9px 0;
+  border: none;
+  color: #42536b;
+  background: transparent;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.saved-nav-button span {
+  display: inline-grid;
+  min-width: 22px;
+  height: 22px;
+  margin-left: 4px;
+  place-items: center;
+  border-radius: 20px;
+  color: var(--blue);
+  background: #edf3ff;
+}
+
+.nav-cta {
+  padding: 11px 17px;
+  border-radius: 7px;
+  color: white;
+  background: var(--blue);
+  text-decoration: none;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.nav-cta:hover {
+  background: var(--blue-dark);
+}
+
+.nav-links {
+  width: min(1240px, 90%);
+  min-height: 43px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  gap: 31px;
+  border-top: 1px solid #f0f2f6;
+}
+
+.nav-links a {
+  color: #617087;
+  text-decoration: none;
+  font-size: 11px;
+  font-weight: 600;
+  transition: color 0.2s ease;
+}
+
+.nav-links a:hover {
+  color: var(--blue);
+}
+
+/* HERO */
+
+.hero {
+  position: relative;
+  padding: 76px 5% 82px;
+  background:
+    radial-gradient(circle at 80% 25%, rgba(95, 145, 255, 0.12), transparent 27%),
+    linear-gradient(115deg, #f4f7ff 0%, #ffffff 58%, #f4f8ff 100%);
+}
+
+.hero-inner {
+  width: min(1240px, 100%);
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: minmax(0, 1.35fr) minmax(280px, 0.65fr);
+  align-items: center;
+  gap: 65px;
+}
+
+.hero-copy {
+  min-width: 0;
+}
+
+.eyebrow,
+.section-eyebrow {
+  display: inline-block;
+  color: var(--blue);
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+}
+
+.eyebrow {
+  padding: 9px 13px;
+  border: 1px solid #dce7ff;
+  border-radius: 5px;
+  background: #eaf1ff;
+}
+
+.hero h1 {
+  margin: 25px 0 18px;
+  color: var(--navy);
+  font-family: 'Manrope', sans-serif;
+  font-size: clamp(42px, 5.2vw, 67px);
+  line-height: 1.11;
+  font-weight: 800;
+  letter-spacing: -3.5px;
+}
+
+.hero h1 span {
+  color: var(--blue);
+}
+
+.hero-description {
+  max-width: 650px;
+  margin: 0;
+  color: #66758b;
+  font-size: 15px;
+  line-height: 1.85;
+}
+
+.hero-search {
+  width: 100%;
+  max-width: 850px;
+  margin-top: 32px;
+  padding: 12px;
+  display: grid;
+  grid-template-columns: minmax(0, 1.4fr) minmax(145px, 0.7fr) auto;
+  align-items: center;
+  gap: 10px;
+  border: 2px solid #d9e4fa;
+  border-radius: 12px;
+  background: #ffffff;
+  box-shadow: 0 14px 38px rgba(27, 60, 120, 0.11);
+}
+
+.hero-search:focus-within {
+  border-color: var(--blue);
+}
+
+.hero-search-field {
+  min-width: 0;
+  padding: 5px 12px;
+}
+
+.hero-search-field label {
+  display: block;
+  margin-bottom: 7px;
+  color: #64748b;
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 0.8px;
+}
+
+.hero-search-field input,
+.hero-search-field select {
+  width: 100%;
+  min-width: 0;
+  padding: 3px 0;
+  border: none;
+  outline: none;
+  color: var(--navy);
+  background: transparent;
+  font-size: 13px;
+}
+
+.hero-search-field input::placeholder {
+  color: #9aa7b9;
+}
+
+.location-field {
+  border-left: 1px solid var(--border);
+}
+
+.primary-button {
+  min-height: 48px;
+  padding: 0 21px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: none;
+  border-radius: 8px;
+  color: white;
+  background: var(--blue);
+  text-decoration: none;
+  text-align: center;
+  font-size: 12px;
+  font-weight: 800;
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.primary-button:hover {
+  background: var(--blue-dark);
+  transform: translateY(-1px);
+}
+
+.hero-search-hint {
+  margin-top: 11px;
+  color: #8b98aa;
+  font-size: 10px;
+}
+
+.hero-actions {
+  margin-top: 24px;
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.text-link {
+  color: var(--blue);
+  text-decoration: none;
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.hero-actions > span {
+  color: #8794a6;
+  font-size: 10px;
+}
+
+.hero-panel {
+  padding: 26px;
+  border: 1px solid #e1e9f7;
+  border-radius: 15px;
+  background: rgba(255, 255, 255, 0.88);
+  box-shadow: 0 22px 60px rgba(30, 61, 110, 0.09);
+}
+
+.panel-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-bottom: 18px;
+  border-bottom: 1px solid #edf0f6;
+}
+
+.panel-top > span:first-child {
+  color: var(--navy);
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+.panel-status {
+  padding: 6px 9px;
+  border-radius: 4px;
+  color: #137b58;
+  background: #e8f7f0;
+  font-size: 9px;
+  font-weight: 800;
+}
+
+.panel-main {
+  padding: 29px 0 31px;
+}
+
+.panel-kicker {
+  color: var(--blue);
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+.panel-main h2 {
+  margin: 12px 0;
+  color: var(--navy);
+  font-family: 'Manrope', sans-serif;
+  font-size: 25px;
+  line-height: 1.35;
+  letter-spacing: -0.8px;
+}
+
+.panel-main p {
+  margin: 0;
+  color: #718096;
+  font-size: 12px;
+  line-height: 1.8;
+}
+
+.panel-bottom {
+  padding-top: 19px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+  border-top: 1px solid #edf0f6;
+}
+
+.panel-bottom div {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.panel-bottom strong {
+  color: var(--navy);
+  font-family: 'Manrope', sans-serif;
+  font-size: 21px;
+}
+
+.panel-bottom span {
+  color: #8190a3;
+  font-size: 9px;
+}
+
+/* TRUST STRIP */
+
+.trust-strip {
+  width: min(1100px, 90%);
+  margin: -1px auto 0;
+  padding: 26px 0;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+  border-bottom: 1px solid var(--border);
+}
+
+.trust-strip div {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.trust-strip strong {
+  color: var(--navy);
+  font-size: 12px;
+}
+
+.trust-strip span {
+  color: #8491a3;
+  font-size: 10px;
+}
+
+/* JOBS SECTION */
+
+.jobs-section {
+  width: min(1240px, 90%);
+  margin: 0 auto;
+  padding: 85px 0 95px;
+  scroll-margin-top: 135px;
+}
+
+.section-heading {
+  margin-bottom: 34px;
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 25px;
+}
+
+.section-heading h2,
+.sources-section h2,
+.employer-section h2 {
+  margin: 12px 0 9px;
+  color: var(--navy);
+  font-family: 'Manrope', sans-serif;
+  font-size: clamp(26px, 3vw, 35px);
+  line-height: 1.25;
+  letter-spacing: -1.2px;
+}
+
+.section-heading p,
+.sources-section > div:first-child p {
+  max-width: 650px;
+  margin: 0;
+  color: #7b899c;
+  font-size: 12px;
+  line-height: 1.8;
+}
+
+.listing-status {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 13px;
+  flex-shrink: 0;
+  border: 1px solid #dcefe6;
+  border-radius: 6px;
+  color: #287b5d;
+  background: #f1faf5;
+  font-size: 10px;
+  font-weight: 700;
+}
+
+.status-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #19a36f;
+}
+
+.jobs-layout {
+  display: grid;
+  grid-template-columns: 245px minmax(0, 1fr);
+  align-items: start;
+  gap: 30px;
+}
+
+.filter-sidebar {
+  position: sticky;
+  top: 145px;
+  padding: 21px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: #ffffff;
+}
+
+.sidebar-heading {
+  margin-bottom: 22px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.sidebar-heading h3 {
+  margin: 0;
+  color: var(--navy);
+  font-size: 13px;
+}
+
+.sidebar-heading button {
+  padding: 4px;
+  border: none;
+  color: var(--blue);
+  background: transparent;
+  font-size: 10px;
+  font-weight: 700;
+}
+
+.filter-group {
+  margin-bottom: 17px;
+}
+
+.filter-group label {
+  display: block;
+  margin-bottom: 8px;
+  color: #53647b;
+  font-size: 10px;
+  font-weight: 700;
+}
+
+.filter-group select,
+.sort-control select {
+  width: 100%;
+  min-height: 40px;
+  padding: 0 10px;
+  border: 1px solid #e1e7ef;
+  border-radius: 6px;
+  outline: none;
+  color: #52637a;
+  background: #ffffff;
+  font-size: 10px;
+}
+
+.filter-group select:focus,
+.sort-control select:focus {
+  border-color: var(--blue);
+}
+
+.sidebar-divider {
+  height: 1px;
+  margin: 20px 0;
+  background: #edf0f5;
+}
+
+.saved-filter {
+  width: 100%;
+  padding: 11px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border: 1px solid #e2e8f1;
+  border-radius: 6px;
+  color: #52637a;
+  background: #ffffff;
+  font-size: 11px;
+  font-weight: 700;
+  text-align: left;
+}
+
+.saved-filter.selected {
+  border-color: #cbdcff;
+  color: var(--blue);
+  background: #f1f5ff;
+}
+
+.saved-count {
+  min-width: 22px;
+  height: 22px;
+  display: grid;
+  place-items: center;
+  border-radius: 20px;
+  color: var(--blue);
+  background: #edf3ff;
+}
+
+.sidebar-note {
+  margin-top: 24px;
+  padding: 13px;
+  border-radius: 7px;
+  background: #f5f8fd;
+}
+
+.sidebar-note strong {
+  color: var(--navy);
+  font-size: 10px;
+}
+
+.sidebar-note p {
+  margin: 7px 0 0;
+  color: #7d8a9c;
+  font-size: 10px;
+  line-height: 1.7;
+}
+
+.jobs-content {
+  min-width: 0;
+}
+
+.jobs-toolbar {
+  min-height: 48px;
+  margin-bottom: 17px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+}
+
+.results-count {
+  color: #77859a;
+  font-size: 11px;
+}
+
+.results-count strong {
+  color: var(--navy);
+  font-size: 15px;
+}
+
+.sort-control {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+
+.sort-control label {
+  color: #8290a2;
+  font-size: 10px;
+}
+
+.sort-control select {
+  width: auto;
+  min-width: 130px;
+}
+
+/* JOB CARDS */
+
+.jobs-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 17px;
+}
+
+.job-card {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  border: 1px solid #e5eaf2;
+  border-radius: 10px;
+  background: #ffffff;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease, transform 0.2s ease;
+}
+
+.job-card:hover {
+  border-color: #cbd9f5;
+  box-shadow: 0 12px 30px rgba(30, 60, 110, 0.07);
+  transform: translateY(-2px);
+}
+
+.job-card-header {
+  padding: 17px 18px 0;
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+
+.publisher-mark {
+  width: 36px;
+  height: 36px;
+  display: grid;
+  place-items: center;
+  border: 1px solid #dce6fa;
+  border-radius: 7px;
+  color: var(--blue);
+  background: #f1f5ff;
+  font-size: 10px;
+  font-weight: 800;
+}
+
+.official-label {
+  color: #6f7f94;
+  font-size: 9px;
+  font-weight: 600;
+}
+
+.save-button {
+  margin-left: auto;
+  padding: 7px 10px;
+  border: 1px solid #e0e6ef;
+  border-radius: 5px;
+  color: #617087;
+  background: #ffffff;
+  font-size: 10px;
+  font-weight: 700;
+}
+
+.save-button:hover,
+.save-button.saved {
+  border-color: #cbdcff;
+  color: var(--blue);
+  background: #f0f5ff;
+}
+
+.job-card-content {
+  padding: 17px 18px 20px;
+  flex: 1;
+}
+
+.job-category {
+  color: var(--blue);
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 0.8px;
+  text-transform: uppercase;
+}
+
+.job-card h3 {
+  margin: 9px 0 5px;
+  color: var(--navy);
+  font-family: 'Manrope', sans-serif;
+  font-size: 17px;
+  line-height: 1.4;
+  letter-spacing: -0.3px;
+}
+
+.job-employer {
+  margin: 0;
+  color: #8491a3;
+  font-size: 10px;
+}
+
+.job-facts {
+  margin-top: 14px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+}
+
+.job-facts span {
+  padding: 6px 8px;
+  border-radius: 4px;
+  color: #64748b;
+  background: #f4f6fa;
+  font-size: 9px;
+}
+
+.job-description {
+  margin: 15px 0 0;
+  display: -webkit-box;
+  overflow: hidden;
+  color: #77859a;
+  font-size: 10px;
+  line-height: 1.75;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 3;
+}
+
+.job-card-footer {
+  padding: 14px 18px 17px;
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 12px;
+  border-top: 1px solid #edf0f5;
+}
+
+.job-footer-info {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.job-footer-info strong {
+  color: var(--navy);
+  font-size: 12px;
+}
+
+.job-footer-info span {
+  color: #8491a3;
+  font-size: 9px;
+}
+
+.details-button {
+  min-height: 35px;
+  padding: 0 12px;
+  flex-shrink: 0;
+  border: 1px solid #d6e2fa;
+  border-radius: 6px;
+  color: var(--blue);
+  background: #f5f8ff;
+  font-size: 10px;
+  font-weight: 800;
+}
+
+.details-button:hover {
+  color: #ffffff;
+  background: var(--blue);
+  border-color: var(--blue);
+}
+
+.empty-state {
+  padding: 65px 25px;
+  border: 1px dashed #dce3ed;
+  border-radius: 10px;
+  background: #fafbfd;
+  text-align: center;
+}
+
+.empty-label {
+  color: var(--blue);
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+.empty-state h3 {
+  margin: 12px 0 8px;
+  color: var(--navy);
+  font-family: 'Manrope', sans-serif;
+  font-size: 21px;
+}
+
+.empty-state p {
+  margin: 0 0 20px;
+  color: #8390a2;
+  font-size: 11px;
+}
+
+/* EMPLOYER SECTION */
+
+.employer-section {
+  width: min(1240px, 90%);
+  margin: 0 auto 80px;
+  padding: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 35px;
+  border-radius: 13px;
+  color: #ffffff;
+  background: linear-gradient(115deg, #142b4a, #1e477e);
+}
+
+.employer-section .section-eyebrow {
+  color: #9dbdff;
+}
+
+.employer-section h2 {
+  max-width: 640px;
+  margin-top: 13px;
+  color: #ffffff;
+}
+
+.employer-section p {
+  max-width: 650px;
+  margin: 0;
+  color: #c2d0e1;
+  font-size: 12px;
+  line-height: 1.8;
+}
+
+.employer-button {
+  padding: 14px 20px;
+  flex-shrink: 0;
+  border-radius: 7px;
+  color: var(--navy);
+  background: #ffffff;
+  text-decoration: none;
+  font-size: 11px;
+  font-weight: 800;
+}
+
+.employer-button:hover {
+  background: #edf3ff;
+}
+
+/* SOURCES */
+
+.sources-section {
+  width: min(1240px, 90%);
+  margin: 0 auto;
+  padding: 0 0 80px;
+  scroll-margin-top: 135px;
+}
+
+.sources-section h2 {
+  margin-bottom: 9px;
+}
+
+.source-card {
+  margin-top: 16px;
+  padding: 19px 21px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  border: 1px solid var(--border);
+  border-radius: 9px;
+}
+
+.source-card > div {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.source-card strong {
+  color: var(--navy);
+  font-size: 12px;
+}
+
+.source-card span {
+  color: #758399;
+  font-size: 10px;
+}
+
+.source-card small {
+  color: #9aa5b4;
+  font-size: 9px;
+}
+
+.source-card a {
+  padding: 10px 13px;
+  flex-shrink: 0;
+  border: 1px solid #d8e3fa;
+  border-radius: 6px;
+  color: var(--blue);
+  text-decoration: none;
+  font-size: 10px;
+  font-weight: 800;
+}
+
+.source-card a:hover {
+  color: #ffffff;
+  background: var(--blue);
+  border-color: var(--blue);
+}
+
+.source-disclaimer {
+  margin-top: 20px;
+  color: #8b98a9;
+  font-size: 10px;
+  line-height: 1.8;
+}
+
+/* FOOTER */
+
+.footer {
+  min-height: 95px;
+  padding: 24px 5%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  border-top: 1px solid var(--border);
+}
+
+.footer .brand-mark {
+  width: 33px;
+  height: 33px;
+  font-size: 17px;
+}
+
+.footer .brand-name {
+  font-size: 18px;
+}
+
+.footer p,
+.footer > span {
+  color: #8a97a8;
+  font-size: 10px;
+}
+
+/* JOB DETAILS MODAL */
+
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  padding: 25px;
+  display: grid;
+  place-items: center;
+  overflow-y: auto;
+  background: rgba(9, 24, 46, 0.68);
+  backdrop-filter: blur(5px);
+}
+
+.job-modal {
+  width: min(680px, 100%);
+  max-height: 90vh;
+  padding: 30px;
+  overflow-y: auto;
+  border-radius: 13px;
+  background: #ffffff;
+  box-shadow: 0 25px 80px rgba(0, 0, 0, 0.25);
+}
+
+.modal-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.modal-header h2 {
+  margin: 10px 0 5px;
+  color: var(--navy);
+  font-family: 'Manrope', sans-serif;
+  font-size: 25px;
+  line-height: 1.3;
+}
+
+.modal-header p {
+  margin: 0;
+  color: #8190a3;
+  font-size: 11px;
+}
+
+.modal-close {
+  padding: 9px 12px;
+  flex-shrink: 0;
+  border: 1px solid #e0e6ef;
+  border-radius: 6px;
+  color: #607087;
+  background: #ffffff;
+  font-size: 10px;
+  font-weight: 700;
+}
+
+.modal-close:hover {
+  color: var(--blue);
+  border-color: #cbdcff;
+}
+
+.modal-tags {
+  margin: 20px 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.modal-tags span {
+  padding: 7px 10px;
+  border-radius: 5px;
+  color: #53647b;
+  background: #f1f4f8;
+  font-size: 10px;
+}
+
+.modal-description {
+  padding: 18px 0;
+  border-top: 1px solid var(--border);
+}
+
+.modal-description h3,
+.requirements-box h3 {
+  margin: 0 0 9px;
+  color: var(--navy);
+  font-size: 13px;
+}
+
+.modal-description p,
+.requirements-box p {
+  margin: 0;
+  color: #6e7d91;
+  font-size: 11px;
+  line-height: 1.85;
+}
+
+.modal-details-grid {
+  margin: 10px 0 20px;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  overflow: hidden;
+  background: var(--border);
+}
+
+.modal-details-grid div {
+  min-width: 0;
+  padding: 13px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  background: #ffffff;
+}
+
+.modal-details-grid span {
+  color: #8491a3;
+  font-size: 9px;
+}
+
+.modal-details-grid strong {
+  color: var(--navy);
+  font-size: 11px;
+  overflow-wrap: anywhere;
+}
+
+.requirements-box {
+  padding: 17px;
+  border-radius: 7px;
+  background: #f5f8fd;
+}
+
+.source-warning {
+  margin-top: 15px;
+  padding: 15px;
+  border: 1px solid #f0e2bd;
+  border-radius: 7px;
+  background: #fffbf1;
+}
+
+.source-warning strong {
+  color: #8a6419;
+  font-size: 11px;
+}
+
+.source-warning p {
+  margin: 7px 0 0;
+  color: #887a5c;
+  font-size: 10px;
+  line-height: 1.75;
+}
+
+.modal-actions {
+  margin-top: 20px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.modal-actions .primary-button {
+  flex: 1;
+}
+
+.secondary-button {
+  min-height: 48px;
+  padding: 0 17px;
+  border: 1px solid #d8e3fa;
+  border-radius: 8px;
+  color: var(--blue);
+  background: #ffffff;
+  font-size: 11px;
+  font-weight: 800;
+}
+
+.secondary-button:hover {
+  background: #f1f5ff;
+}
+
+.modal-source {
+  margin: 17px 0 0;
+  color: #9aa5b4;
+  font-size: 9px;
+}
+
+/* RESPONSIVE TABLET */
+
+@media (max-width: 1050px) {
+  .navbar-main,
+  .nav-links {
+    width: 92%;
+  }
+
+  .nav-search {
+    max-width: 340px;
+  }
+
+  .hero-inner {
+    gap: 35px;
+  }
+
+  .hero h1 {
+    font-size: 53px;
+  }
+
+  .jobs-section,
+  .sources-section {
+    width: 92%;
+  }
+
+  .jobs-layout {
+    grid-template-columns: 220px minmax(0, 1fr);
+    gap: 20px;
+  }
+
+  .jobs-grid {
+    gap: 13px;
+  }
+}
+
+/* RESPONSIVE MOBILE */
+
+@media (max-width: 760px) {
+  html {
+    scroll-padding-top: 150px;
+  }
+
+  .navbar-main {
+    width: 92%;
+    min-height: 67px;
+    flex-wrap: wrap;
+    gap: 12px;
+    padding: 10px 0;
+  }
+
+  .brand-mark {
+    width: 34px;
+    height: 34px;
+    font-size: 18px;
+  }
+
+  .brand-name {
+    font-size: 18px;
+  }
+
+  .nav-search {
+    order: 3;
+    width: 100%;
+    max-width: none;
+    flex-basis: 100%;
+    height: 40px;
+  }
+
+  .nav-actions {
+    gap: 12px;
+  }
+
+  .saved-nav-button {
+    font-size: 10px;
+  }
+
+  .nav-cta {
+    padding: 10px 12px;
+    font-size: 10px;
+  }
+
+  .nav-links {
+    width: 92%;
+    min-height: 39px;
+    gap: 0;
+    justify-content: space-between;
+    overflow-x: auto;
+  }
+
+  .nav-links a {
+    padding: 12px 8px;
+    flex-shrink: 0;
+    font-size: 9px;
+  }
+
+  .hero {
+    padding: 54px 5% 58px;
+  }
+
+  .hero-inner {
+    grid-template-columns: 1fr;
+    gap: 35px;
+  }
+
+  .hero h1 {
+    margin-top: 20px;
+    font-size: clamp(39px, 10vw, 52px);
+    letter-spacing: -2.5px;
+  }
+
+  .hero-description {
+    font-size: 13px;
+  }
+
+  .hero-search {
+    grid-template-columns: 1fr;
+    gap: 7px;
+    padding: 12px;
+  }
+
+  .hero-search-field {
+    padding: 9px 8px;
+  }
+
+  .location-field {
+    border-top: 1px solid var(--border);
+    border-left: none;
+  }
+
+  .hero-search-field input,
+  .hero-search-field select {
+    font-size: 12px;
+  }
+
+  .primary-button {
+    width: 100%;
+  }
+
+  .hero-panel {
+    padding: 21px;
+  }
+
+  .panel-main {
+    padding: 23px 0;
+  }
+
+  .panel-main h2 {
+    font-size: 22px;
+  }
+
+  .trust-strip {
+    width: 90%;
+    grid-template-columns: 1fr;
+    gap: 17px;
+    padding: 23px 0;
+  }
+
+  .trust-strip div {
+    gap: 4px;
+  }
+
+  .jobs-section {
+    width: 90%;
+    padding: 60px 0;
+    scroll-margin-top: 150px;
+  }
+
+  .section-heading {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 17px;
+  }
+
+  .section-heading h2 {
+    font-size: 28px;
+  }
+
+  .jobs-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .filter-sidebar {
+    position: static;
+    padding: 17px;
+  }
+
+  .sidebar-note {
+    display: none;
+  }
+
+  .jobs-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .job-card h3 {
+    font-size: 17px;
+  }
+
+  .jobs-toolbar {
+    align-items: flex-start;
+  }
+
+  .sort-control {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 5px;
+  }
+
+  .sort-control select {
+    min-width: 115px;
+    min-height: 35px;
+  }
+
+  .employer-section {
+    width: 90%;
+    margin-bottom: 60px;
+    padding: 30px 23px;
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .employer-section h2 {
+    font-size: 26px;
+  }
+
+  .employer-button {
+    width: 100%;
+    text-align: center;
+  }
+
+  .sources-section {
+    width: 90%;
+    padding-bottom: 55px;
+  }
+
+  .source-card {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .source-card a {
+    width: 100%;
+    text-align: center;
+  }
+
+  .footer {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 12px;
+    padding: 25px 5%;
+  }
+
+  .footer p,
+  .footer > span {
+    margin: 0;
+  }
+
+  .modal-overlay {
+    padding: 12px;
+  }
+
+  .job-modal {
+    padding: 22px 17px;
+    max-height: 94vh;
+  }
+
+  .modal-header h2 {
+    font-size: 21px;
+  }
+
+  .modal-details-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .modal-actions {
+    flex-direction: column;
+  }
+
+  .modal-actions .primary-button,
+  .secondary-button {
+    width: 100%;
+  }
+}
+
+@media (max-width: 390px) {
+  .nav-links a {
+    font-size: 8px;
+    padding-inline: 5px;
+  }
+
+  .nav-actions {
+    gap: 8px;
+  }
+
+  .saved-nav-button {
+    font-size: 9px;
+  }
+
+  .nav-cta {
+    padding: 9px;
+    font-size: 9px;
+  }
+
+  .job-card-footer {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .details-button {
+    width: 100%;
+  }
+
+  .modal-details-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+========== FILE: C:\Users\ATZ COMPUTERS\Desktop\CareerBridge\src\App.jsx ==========
+
+import { useEffect, useMemo, useState } from 'react'
+import jobs from './data/jobs'
+import './App.css'
+
+const ALL_CATEGORIES = 'All categories'
+const ALL_LOCATIONS = 'All locations'
+const ALL_TYPES = 'All contract types'
+const STORAGE_KEY = 'careerbridge-saved-jobs'
+
+function readSavedJobs() {
+  try {
+    const stored = JSON.parse(localStorage.getItem(STORAGE_KEY) || '[]')
+    return Array.isArray(stored) ? stored : []
+  } catch {
+    return []
+  }
+}
+
+function formatDate(date) {
+  if (!date) return 'Not specified'
+
+  return new Date(`${date}T12:00:00`).toLocaleDateString('en-GB', {
+    day: 'numeric',
+    month: 'short',
+    year: 'numeric',
+  })
+}
+
+function isExpired(job) {
+  if (!job.deadline) return false
+
+  const deadline = new Date(`${job.deadline}T23:59:59+01:00`)
+  return deadline.getTime() < Date.now()
+}
+
+function getDaysRemaining(deadline) {
+  if (!deadline) return null
+
+  const end = new Date(`${deadline}T23:59:59+01:00`)
+  const difference = end.getTime() - Date.now()
+
+  return Math.ceil(difference / (1000 * 60 * 60 * 24))
+}
+
+function App() {
+  const [search, setSearch] = useState('')
+  const [location, setLocation] = useState(ALL_LOCATIONS)
+  const [category, setCategory] = useState(ALL_CATEGORIES)
+  const [contractType, setContractType] = useState(ALL_TYPES)
+  const [sortBy, setSortBy] = useState('newest')
+  const [savedJobs, setSavedJobs] = useState(readSavedJobs)
+  const [showSavedOnly, setShowSavedOnly] = useState(false)
+  const [selectedJob, setSelectedJob] = useState(null)
+
+  const categories = useMemo(
+    () => [...new Set(jobs.map((job) => job.category))].sort(),
+    []
+  )
+
+  const locations = useMemo(
+    () => [...new Set(jobs.map((job) => job.location))].sort(),
+    []
+  )
+
+  const contractTypes = useMemo(
+    () => [...new Set(jobs.map((job) => job.type))].sort(),
+    []
+  )
+
+  const activeJobs = useMemo(
+    () => jobs.filter((job) => !isExpired(job)),
+    []
+  )
+
+  useEffect(() => {
+    try {
+      localStorage.setItem(STORAGE_KEY, JSON.stringify(savedJobs))
+    } catch {
+      // The app remains usable if browser storage is unavailable.
+    }
+  }, [savedJobs])
+
+  useEffect(() => {
+    if (!selectedJob) return undefined
+
+    function handleKeyDown(event) {
+      if (event.key === 'Escape') {
+        setSelectedJob(null)
+      }
+    }
+
+    document.addEventListener('keydown', handleKeyDown)
+    document.body.style.overflow = 'hidden'
+
+    return () => {
+      document.removeEventListener('keydown', handleKeyDown)
+      document.body.style.overflow = ''
+    }
+  }, [selectedJob])
+
+  const filteredJobs = useMemo(() => {
+    const searchText = search.toLowerCase().trim()
+
+    const results = activeJobs.filter((job) => {
+      const searchableContent = [
+        job.title,
+        job.employer,
+        job.location,
+        job.category,
+        job.type,
+        job.salary,
+        job.experience,
+        job.description,
+        job.requirements,
+        job.reference,
+      ]
+        .filter(Boolean)
+        .join(' ')
+        .toLowerCase()
+
+      const matchesSearch = searchableContent.includes(searchText)
+      const matchesLocation =
+        location === ALL_LOCATIONS || job.location === location
+      const matchesCategory =
+        category === ALL_CATEGORIES || job.category === category
+      const matchesType =
+        contractType === ALL_TYPES || job.type === contractType
+      const matchesSaved =
+        !showSavedOnly || savedJobs.includes(job.id)
+
+      return (
+        matchesSearch &&
+        matchesLocation &&
+        matchesCategory &&
+        matchesType &&
+        matchesSaved
+      )
+    })
+
+    if (sortBy === 'newest') {
+      results.sort(
+        (a, b) => new Date(b.publishedDate) - new Date(a.publishedDate)
+      )
+    }
+
+    if (sortBy === 'deadline') {
+      results.sort(
+        (a, b) => new Date(a.deadline) - new Date(b.deadline)
+      )
+    }
+
+    if (sortBy === 'alphabetical') {
+      results.sort((a, b) => a.title.localeCompare(b.title))
+    }
+
+    return results
+  }, [
+    activeJobs,
+    search,
+    location,
+    category,
+    contractType,
+    showSavedOnly,
+    savedJobs,
+    sortBy,
+  ])
+
+  function toggleSaved(id) {
+    setSavedJobs((previous) =>
+      previous.includes(id)
+        ? previous.filter((jobId) => jobId !== id)
+        : [...previous, id]
+    )
+  }
+
+  function resetFilters() {
+    setSearch('')
+    setLocation(ALL_LOCATIONS)
+    setCategory(ALL_CATEGORIES)
+    setContractType(ALL_TYPES)
+    setSortBy('newest')
+    setShowSavedOnly(false)
+  }
+
+  function goToJobs() {
+    document.getElementById('jobs')?.scrollIntoView({
+      behavior: 'smooth',
+      block: 'start',
+    })
+  }
+
+  function handleSearch(event) {
+    event.preventDefault()
+    setShowSavedOnly(false)
+    goToJobs()
+  }
+
+  function showSavedJobs() {
+    setShowSavedOnly(true)
+    setCategory(ALL_CATEGORIES)
+    setContractType(ALL_TYPES)
+    setLocation(ALL_LOCATIONS)
+    goToJobs()
+  }
+
+  function selectCategory(value) {
+    setCategory(value)
+    setShowSavedOnly(false)
+    goToJobs()
+  }
+
+  const savedCount = savedJobs.length
+
+  return (
+    <div className="app" id="home">
+      <header className="navbar">
+        <div className="navbar-main">
+          <a href="#home" className="brand" aria-label="CareerBridge home">
+            <span className="brand-mark">C</span>
+            <span className="brand-name">
+              Career<span>Bridge</span>
+            </span>
+          </a>
+
+          <form className="nav-search" onSubmit={handleSearch}>
+            <label htmlFor="nav-search-input" className="sr-only">
+              Search opportunities
+            </label>
+            <input
+              id="nav-search-input"
+              type="search"
+              placeholder="Search jobs, skills or locations"
+              value={search}
+              onChange={(event) => setSearch(event.target.value)}
+            />
+            <button type="submit">Search</button>
+          </form>
+
+          <div className="nav-actions">
+            <button className="saved-nav-button" onClick={showSavedJobs}>
+              Saved <span>{savedCount}</span>
+            </button>
+            <a href="#jobs" className="nav-cta">
+              Find jobs
+            </a>
+          </div>
+        </div>
+
+        <nav className="nav-links" aria-label="Main navigation">
+          <a href="#home">Home</a>
+          <a href="#jobs">Find opportunities</a>
+          <a href="#categories">Explore categories</a>
+          <a href="#employers">For employers</a>
+          <a href="#sources">Our sources</a>
+        </nav>
+      </header>
+
+      <main>
+        <section className="hero">
+          <div className="hero-inner">
+            <div className="hero-copy">
+              <span className="eyebrow">
+                CAREER OPPORTUNITIES IN CAMEROON
+              </span>
+
+              <h1>
+                Find work that
+                <br />
+                <span>moves you forward.</span>
+              </h1>
+
+              <p className="hero-description">
+                Explore employment opportunities from recruitment
+                organisations and employers across Cameroon.
+                Discover a role, review its requirements and apply
+                through the original publisher.
+              </p>
+
+              <form className="hero-search" onSubmit={handleSearch}>
+                <div className="hero-search-field">
+                  <label htmlFor="hero-search-input">
+                    JOB TITLE, SKILL OR KEYWORD
+                  </label>
+                  <input
+                    id="hero-search-input"
+                    type="search"
+                    placeholder="Example: Developer, Sales, Accountant..."
+                    value={search}
+                    onChange={(event) => setSearch(event.target.value)}
+                  />
+                </div>
+
+                <div className="hero-search-field location-field">
+                  <label htmlFor="hero-location">LOCATION</label>
+                  <select
+                    id="hero-location"
+                    value={location}
+                    onChange={(event) => setLocation(event.target.value)}
+                  >
+                    <option>{ALL_LOCATIONS}</option>
+                    {locations.map((item) => (
+                      <option key={item} value={item}>
+                        {item}
+                      </option>
+                    ))}
+                  </select>
+                </div>
+
+                <button type="submit" className="primary-button">
+                  Search opportunities
+                </button>
+              </form>
+
+              <div className="hero-search-hint">
+                Search by job title, employer, skill, location or reference.
+              </div>
+
+              <div className="hero-actions">
+                <a href="#jobs" className="text-link">
+                  Browse available opportunities
+                </a>
+                <span>Updated from published source pages</span>
+              </div>
+            </div>
+
+            <div className="hero-panel" aria-label="CareerBridge information">
+              <div className="panel-top">
+                <span>CAREERBRIDGE</span>
+                <span className="panel-status">CAMEROON</span>
+              </div>
+
+              <div className="panel-main">
+                <span className="panel-kicker">YOUR NEXT STEP</span>
+                <h2>Make your search more focused.</h2>
+                <p>
+                  Compare opportunities, understand the requirements
+                  and follow the original application source.
+                </p>
+              </div>
+
+              <div className="panel-bottom">
+                <div>
+                  <strong>{activeJobs.length}</strong>
+                  <span>Current listings</span>
+                </div>
+                <div>
+                  <strong>{categories.length}</strong>
+                  <span>Job categories</span>
+                </div>
+                <div>
+                  <strong>{locations.length}</strong>
+                  <span>Locations</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section className="trust-strip">
+          <div>
+            <strong>Original vacancy links</strong>
+            <span>Go to the publisher's listing</span>
+          </div>
+          <div>
+            <strong>Clear requirements</strong>
+            <span>Review experience and conditions</span>
+          </div>
+          <div>
+            <strong>Saved opportunities</strong>
+            <span>Keep track in this browser</span>
+          </div>
+        </section>
+
+        <section className="jobs-section" id="jobs">
+          <div className="section-heading">
+            <div>
+              <span className="section-eyebrow">EXPLORE OPPORTUNITIES</span>
+              <h2>
+                {showSavedOnly ? 'Your saved opportunities' : 'Find your next role'}
+              </h2>
+              <p>
+                Browse published opportunities and check the original
+                vacancy page before applying.
+              </p>
+            </div>
+
+            <div className="listing-status">
+              <span className="status-dot"></span>
+              {activeJobs.length} current listings in this dataset
+            </div>
+          </div>
+
+          <div className="jobs-layout">
+            <aside className="filter-sidebar" id="categories">
+              <div className="sidebar-heading">
+                <h3>Refine your search</h3>
+                <button onClick={resetFilters}>Reset</button>
+              </div>
+
+              <div className="filter-group">
+                <label htmlFor="category-filter">Category</label>
+                <select
+                  id="category-filter"
+                  value={category}
+                  onChange={(event) => {
+                    setCategory(event.target.value)
+                    setShowSavedOnly(false)
+                  }}
+                >
+                  <option>{ALL_CATEGORIES}</option>
+                  {categories.map((item) => (
+                    <option key={item} value={item}>
+                      {item}
+                    </option>
+                  ))}
+                </select>
+              </div>
+
+              <div className="filter-group">
+                <label htmlFor="location-filter">Location</label>
+                <select
+                  id="location-filter"
+                  value={location}
+                  onChange={(event) => {
+                    setLocation(event.target.value)
+                    setShowSavedOnly(false)
+                  }}
+                >
+                  <option>{ALL_LOCATIONS}</option>
+                  {locations.map((item) => (
+                    <option key={item} value={item}>
+                      {item}
+                    </option>
+                  ))}
+                </select>
+              </div>
+
+              <div className="filter-group">
+                <label htmlFor="type-filter">Contract type</label>
+                <select
+                  id="type-filter"
+                  value={contractType}
+                  onChange={(event) => {
+                    setContractType(event.target.value)
+                    setShowSavedOnly(false)
+                  }}
+                >
+                  <option>{ALL_TYPES}</option>
+                  {contractTypes.map((item) => (
+                    <option key={item} value={item}>
+                      {item}
+                    </option>
+                  ))}
+                </select>
+              </div>
+
+              <div className="sidebar-divider"></div>
+
+              <button
+                className={`saved-filter ${showSavedOnly ? 'selected' : ''}`}
+                onClick={() => setShowSavedOnly((value) => !value)}
+              >
+                <span>Show saved jobs</span>
+                <span className="saved-count">{savedCount}</span>
+              </button>
+
+              <div className="sidebar-note">
+                <strong>Application reminder</strong>
+                <p>
+                  CareerBridge directs you to the original publisher.
+                  Always confirm that a vacancy is still open.
+                </p>
+              </div>
+            </aside>
+
+            <div className="jobs-content">
+              <div className="jobs-toolbar">
+                <div className="results-count">
+                  <strong>{filteredJobs.length}</strong>
+                  {' '}opportunities found
+                </div>
+
+                <div className="sort-control">
+                  <label htmlFor="sort-filter">Sort by</label>
+                  <select
+                    id="sort-filter"
+                    value={sortBy}
+                    onChange={(event) => setSortBy(event.target.value)}
+                  >
+                    <option value="newest">Most recent</option>
+                    <option value="deadline">Deadline soonest</option>
+                    <option value="alphabetical">Job title</option>
+                  </select>
+                </div>
+              </div>
+
+              {filteredJobs.length > 0 ? (
+                <div className="jobs-grid">
+                  {filteredJobs.map((job) => {
+                    const daysRemaining = getDaysRemaining(job.deadline)
+                    const isSaved = savedJobs.includes(job.id)
+
+                    return (
+                      <article className="job-card" key={job.id}>
+                        <div className="job-card-header">
+                          <div className="publisher-mark">FNE</div>
+                          <span className="official-label">
+                            Official source listing
+                          </span>
+                          <button
+                            className={`save-button ${isSaved ? 'saved' : ''}`}
+                            onClick={() => toggleSaved(job.id)}
+                            aria-label={
+                              isSaved
+                                ? `Remove ${job.title} from saved jobs`
+                                : `Save ${job.title}`
+                            }
+                          >
+                            {isSaved ? 'Saved' : 'Save'}
+                          </button>
+                        </div>
+
+                        <div className="job-card-content">
+                          <span className="job-category">{job.category}</span>
+                          <h3>{job.title}</h3>
+                          <p className="job-employer">{job.employer}</p>
+
+                          <div className="job-facts">
+                            <span>{job.location}</span>
+                            <span>{job.type}</span>
+                            <span>{job.experience}</span>
+                          </div>
+
+                          <p className="job-description">
+                            {job.description}
+                          </p>
+                        </div>
+
+                        <div className="job-card-footer">
+                          <div className="job-footer-info">
+                            <strong>{job.salary}</strong>
+                            <span>
+                              Deadline: {formatDate(job.deadline)}
+                            </span>
+                            <span>
+                              {daysRemaining !== null
+                                ? `${daysRemaining} day(s) remaining`
+                                : 'Deadline not specified'}
+                            </span>
+                          </div>
+
+                          <button
+                            className="details-button"
+                            onClick={() => setSelectedJob(job)}
+                          >
+                            View details
+                          </button>
+                        </div>
+                      </article>
+                    )
+                  })}
+                </div>
+              ) : (
+                <div className="empty-state">
+                  <span className="empty-label">NO RESULTS</span>
+                  <h3>No opportunities match your search.</h3>
+                  <p>
+                    Try a different keyword or remove one or more filters.
+                  </p>
+                  <button className="primary-button" onClick={resetFilters}>
+                    Clear all filters
+                  </button>
+                </div>
+              )}
+            </div>
+          </div>
+        </section>
+
+        <section className="employer-section" id="employers">
+          <div className="employer-copy">
+            <span className="section-eyebrow">FOR EMPLOYERS</span>
+            <h2>Reach candidates through trusted recruitment channels.</h2>
+            <p>
+              CareerBridge is currently a discovery platform. Employers
+              should publish vacancies through their official recruitment
+              channels. Direct employer submissions to CareerBridge are
+              not available yet.
+            </p>
+          </div>
+
+          <a
+            href="https://fnecm.org/"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="employer-button"
+          >
+            Visit FNE website
+          </a>
+        </section>
+
+        <section className="sources-section" id="sources">
+          <div>
+            <span className="section-eyebrow">SOURCE TRANSPARENCY</span>
+            <h2>Check opportunities at their source.</h2>
+            <p>
+              Vacancy information can change. Use the publisher's website
+              to confirm availability, requirements and application steps.
+            </p>
+          </div>
+
+          <div className="source-card">
+            <div>
+              <strong>Fonds National de lâ€™Emploi (FNE)</strong>
+              <span>Official vacancy listings and recruitment information</span>
+              <small>Source pages checked: 31 December 2026</small>
+            </div>
+            <a
+              href="https://fnecm.org/offres"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Browse FNE vacancies
+            </a>
+          </div>
+
+          <div className="source-card">
+            <div>
+              <strong>FNECONNECT</strong>
+              <span>FNE's employment platform for candidates and employers</span>
+              <small>Use the platform to check current services and listings.</small>
+            </div>
+            <a
+              href="https://fneconnect.cm"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Visit FNECONNECT
+            </a>
+          </div>
+
+          <p className="source-disclaimer">
+            CareerBridge is an independent discovery interface and is not
+            affiliated with or endorsed by the FNE. A listing shown here
+            is not a guarantee that the vacancy remains available.
+          </p>
+        </section>
+      </main>
+
+      <footer className="footer">
+        <a href="#home" className="brand">
+          <span className="brand-mark">C</span>
+          <span className="brand-name">
+            Career<span>Bridge</span>
+          </span>
+        </a>
+
+        <p>Connecting Cameroon to opportunity.</p>
+
+        <span>
+          Â© {new Date().getFullYear()} CareerBridge. All rights reserved.
+        </span>
+      </footer>
+
+      {selectedJob && (
+        <div
+          className="modal-overlay"
+          onMouseDown={(event) => {
+            if (event.target === event.currentTarget) {
+              setSelectedJob(null)
+            }
+          }}
+        >
+          <section
+            className="job-modal"
+            role="dialog"
+            aria-modal="true"
+            aria-labelledby="job-modal-title"
+          >
+            <div className="modal-header">
+              <div>
+                <span className="section-eyebrow">VACANCY DETAILS</span>
+                <h2 id="job-modal-title">{selectedJob.title}</h2>
+                <p>{selectedJob.employer}</p>
+              </div>
+
+              <button
+                className="modal-close"
+                onClick={() => setSelectedJob(null)}
+                aria-label="Close vacancy details"
+              >
+                Close
+              </button>
+            </div>
+
+            <div className="modal-tags">
+              <span>{selectedJob.category}</span>
+              <span>{selectedJob.location}</span>
+              <span>{selectedJob.type}</span>
+            </div>
+
+            <div className="modal-description">
+              <h3>About this opportunity</h3>
+              <p>{selectedJob.description}</p>
+            </div>
+
+            <div className="modal-details-grid">
+              <div>
+                <span>Salary</span>
+                <strong>{selectedJob.salary}</strong>
+              </div>
+              <div>
+                <span>Experience</span>
+                <strong>{selectedJob.experience}</strong>
+              </div>
+              <div>
+                <span>Positions available</span>
+                <strong>{selectedJob.positions}</strong>
+              </div>
+              <div>
+                <span>Contract type</span>
+                <strong>{selectedJob.type}</strong>
+              </div>
+              <div>
+                <span>Published</span>
+                <strong>{formatDate(selectedJob.publishedDate)}</strong>
+              </div>
+              <div>
+                <span>Application deadline</span>
+                <strong>{formatDate(selectedJob.deadline)}</strong>
+              </div>
+              <div>
+                <span>Reference</span>
+                <strong>{selectedJob.reference}</strong>
+              </div>
+              <div>
+                <span>Source checked</span>
+                <strong>{formatDate(selectedJob.verifiedAt)}</strong>
+              </div>
+            </div>
+
+            <div className="requirements-box">
+              <h3>Requirements and conditions</h3>
+              <p>{selectedJob.requirements}</p>
+            </div>
+
+            <div className="source-warning">
+              <strong>Before applying</strong>
+              <p>
+                This information was collected from the original FNE
+                listing. Confirm that the vacancy is still open and
+                review the complete requirements on the publisher's page.
+              </p>
+            </div>
+
+            <div className="modal-actions">
+              <a
+                href={selectedJob.sourceUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="primary-button"
+              >
+                Open original vacancy
+              </a>
+
+              <button
+                className="secondary-button"
+                onClick={() => toggleSaved(selectedJob.id)}
+              >
+                {savedJobs.includes(selectedJob.id)
+                  ? 'Remove from saved'
+                  : 'Save this opportunity'}
+              </button>
+            </div>
+
+            <p className="modal-source">
+              Source: {selectedJob.sourceName} Â· {selectedJob.reference}
+            </p>
+          </section>
+        </div>
+      )}
+    </div>
+  )
+}
+
+export default App
+
+========== FILE: C:\Users\ATZ COMPUTERS\Desktop\CareerBridge\src\index.css ==========
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap');
+
+:root {
+  font-family: 'DM Sans', Arial, sans-serif;
+  color: #172b4d;
+  background: #ffffff;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+
+  --blue: #2457d6;
+  --blue-dark: #1744b5;
+  --navy: #142b4a;
+  --text: #172b4d;
+  --muted: #66758b;
+  --border: #e5eaf2;
+  --surface: #f7f9fc;
+  --green: #138a60;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  min-width: 320px;
+  scroll-behavior: smooth;
+  scroll-padding-top: 125px;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  margin: 0;
+}
+
+body,
+button,
+input,
+select,
+textarea {
+  font-family: 'DM Sans', Arial, sans-serif;
+}
+
+button,
+input,
+select {
+  font: inherit;
+}
+
+button,
+a,
+input,
+select {
+  -webkit-tap-highlight-color: transparent;
+}
+
+button {
+  cursor: pointer;
+}
+
+a {
+  color: inherit;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+::selection {
+  color: #ffffff;
+  background: #2457d6;
+}
+
+:focus-visible {
+  outline: 3px solid rgba(36, 87, 214, 0.35);
+  outline-offset: 3px;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+========== FILE: C:\Users\ATZ COMPUTERS\Desktop\CareerBridge\src\main.jsx ==========
+import { StrictMode } from 'react'
+import { createRoot } from 'react-dom/client'
+import './index.css'
+import App from './App.jsx'
+
+createRoot(document.getElementById('root')).render(
+  <StrictMode>
+    <App />
+  </StrictMode>,
+)
+
+========== FILE: C:\Users\ATZ COMPUTERS\Desktop\CareerBridge\src\data\jobs.js ==========
+
+const jobs = [
+  {
+    id: 'fne-009458',
+    title: 'Commercial',
+    employer: 'Not disclosed by publisher',
+    location: 'Bonanjo, Douala',
+    category: 'Sales',
+    type: 'CDD',
+    salary: '50,000 â€“ 75,000 FCFA',
+    experience: 'Beginner accepted',
+    positions: '1 position',
+    publishedDate: '2026-12-23',
+    deadline: '2027-01-04',
+    reference: 'NET-OE-2026-009458',
+    requirements: 'French language skills. The listing mentions transport and telephone allowances, plus a performance-based monthly bonus.',
+    description:
+      'Prospect pharmacies, clinics and healthcare professionals. Present products, develop sales, build and maintain a client portfolio, negotiate, follow orders and payments, and work towards commercial targets.',
+    sourceName: 'Fonds National de lâ€™Emploi (FNE)',
+    sourceUrl: 'https://fnecm.org/offre/NET-OE-2026-009458',
+    verifiedAt: '2026-12-31',
+  },
+  {
+    id: 'fne-009454',
+    title: 'SecrÃ©taire Bureautique Francophone',
+    employer: 'Not disclosed by publisher',
+    location: 'YaoundÃ©',
+    category: 'Administration',
+    type: 'CDI',
+    salary: '45,000 FCFA',
+    experience: '6 months preferred',
+    positions: '1 position',
+    publishedDate: '2026-12-21',
+    deadline: '2027-01-04',
+    reference: 'NET-OE-2026-009454',
+    requirements: 'Female applicants specified by the publisher. French language skills. Six months of experience preferred.',
+    description:
+      'Welcome and orient customers, handle telephone reception, type and format documents, print, scan, photocopy, bind documents, follow orders and carry out document-related tasks.',
+    sourceName: 'Fonds National de lâ€™Emploi (FNE)',
+    sourceUrl: 'https://fnecm.org/offre/NET-OE-2026-009454',
+    verifiedAt: '2026-12-31',
+  },
+  {
+    id: 'fne-009465',
+    title: 'EmployÃ© de MÃ©nage',
+    employer: 'Not disclosed by publisher',
+    location: 'Douala â€“ Logbaba',
+    category: 'Other',
+    type: 'CDI',
+    salary: '70,000 â€“ 75,000 FCFA',
+    experience: '24 months required',
+    positions: '1 position',
+    publishedDate: '2026-12-29',
+    deadline: '2027-01-03',
+    reference: 'NET-OE-2026-009465',
+    requirements: 'The publisher specifies an age range of 35â€“45 years, French language skills and at least 24 months of experience.',
+    description:
+      'Maintain living spaces, clean the kitchen and sanitary areas, manage laundry and waste, and perform other household maintenance duties. The listing specifies working hours of 7:00 to 17:00.',
+    sourceName: 'Fonds National de lâ€™Emploi (FNE)',
+    sourceUrl: 'https://fnecm.org/offre/NET-OE-2026-009465',
+    verifiedAt: '2026-12-31',
+  },
+  {
+    id: 'fne-009457',
+    title: 'Agent Commercial â€“ CybersÃ©curitÃ©',
+    employer: 'Not disclosed by publisher',
+    location: 'YaoundÃ©',
+    category: 'Sales',
+    type: 'CDI',
+    salary: 'Not specified',
+    experience: '48 months preferred',
+    positions: '1 position',
+    publishedDate: '2026-12-22',
+    deadline: '2027-01-08',
+    reference: 'NET-OE-2026-009457',
+    requirements: 'French and English language skills. The listing requests at least 48 months of experience.',
+    description:
+      'Prospect new clients and understand their cybersecurity needs. Present audit, monitoring, compliance and training services. Prepare offers, negotiate sales, maintain client relationships and monitor the market.',
+    sourceName: 'Fonds National de lâ€™Emploi (FNE)',
+    sourceUrl: 'https://fnecm.org/offre/NET-OE-2026-009457',
+    verifiedAt: '2026-12-31',
+  },
+  {
+    id: 'fne-001546',
+    title: 'Agent Commercial',
+    employer: 'Not disclosed by publisher',
+    location: 'YaoundÃ© â€“ Mvan',
+    category: 'Sales',
+    type: 'CDI',
+    salary: '70,000 FCFA',
+    experience: 'Not required by publisher',
+    positions: '4 positions',
+    publishedDate: '2026-12-09',
+    deadline: '2027-01-10',
+    reference: 'J01-OE-2026-001546',
+    requirements: 'The FNE listing indicates that experience is not required.',
+    description:
+      'Develop company sales, manage a client portfolio, prospect potential customers, identify their needs and present suitable products or services.',
+    sourceName: 'Fonds National de lâ€™Emploi (FNE)',
+    sourceUrl: 'https://fnecm.org/offre/J01-OE-2026-001546',
+    verifiedAt: '2026-12-31',
+  },
+  {
+    id: 'fne-009453',
+    title: 'HÃ´tesse dâ€™Accueil',
+    employer: 'Not disclosed by publisher',
+    location: 'Douala',
+    category: 'Administration',
+    type: 'CDI',
+    salary: '100,000 FCFA',
+    experience: 'Not specified',
+    positions: '1 position',
+    publishedDate: '2026-12-17',
+    deadline: '2027-01-23',
+    reference: 'NET-OE-2026-009453',
+    requirements: 'The publisher specifies female applicants and an upper age limit of 25 years. French and English language skills are required.',
+    description:
+      'Welcome visitors, handle telephone reception, provide information and directions, manage the reception area and monitor visitor entries and exits.',
+    sourceName: 'Fonds National de lâ€™Emploi (FNE)',
+    sourceUrl: 'https://fnecm.org/offre/NET-OE-2026-009453',
+    verifiedAt: '2026-12-31',
+  },
+  {
+    id: 'fne-009452',
+    title: 'SecrÃ©taire dâ€™Administration',
+    employer: 'Not disclosed by publisher',
+    location: 'Douala',
+    category: 'Administration',
+    type: 'CDI',
+    salary: '150,000 â€“ 200,000 FCFA',
+    experience: 'Not specified',
+    positions: '1 position',
+    publishedDate: '2026-12-17',
+    deadline: '2027-01-16',
+    reference: 'NET-OE-2026-009452',
+    requirements: 'The publisher specifies female applicants and an upper age limit of 25 years. French and English language skills are required.',
+    description:
+      'Handle reception and communication, provide administrative support and manage general office activities.',
+    sourceName: 'Fonds National de lâ€™Emploi (FNE)',
+    sourceUrl: 'https://fnecm.org/offre/NET-OE-2026-009452',
+    verifiedAt: '2026-12-31',
+  },
+  {
+    id: 'fne-001515',
+    title: 'Chauffeur Livreur',
+    employer: 'Not disclosed by publisher',
+    location: 'YaoundÃ© â€“ Emombo',
+    category: 'Transport',
+    type: 'CDI',
+    salary: '80,000 â€“ 100,000 FCFA',
+    experience: '12 months required',
+    positions: '1 position',
+    publishedDate: '2026-12-03',
+    deadline: '2027-01-06',
+    reference: 'J01-OE-2026-001515',
+    requirements: 'The publisher specifies male applicants, an age range of 25â€“45 years and at least 12 months of experience.',
+    description:
+      'Deliver company products using the assigned vehicle and carry out other company errands.',
+    sourceName: 'Fonds National de lâ€™Emploi (FNE)',
+    sourceUrl: 'https://fnecm.org/offre/J01-OE-2026-001515',
+    verifiedAt: '2026-12-31',
+  },
+  {
+    id: 'fne-001520',
+    title: 'Vendeur',
+    employer: 'Not disclosed by publisher',
+    location: 'YaoundÃ©',
+    category: 'Sales',
+    type: 'CDI',
+    salary: '120,000 FCFA',
+    experience: '12 months preferred',
+    positions: '10 positions',
+    publishedDate: '2026-12-03',
+    deadline: '2027-01-07',
+    reference: 'J01-OE-2026-001520',
+    requirements: 'The publisher specifies female applicants and an age range of 16â€“60 years. Twelve months of experience is preferred.',
+    description:
+      'Develop sales, prospect customers, understand customer needs, present appropriate products and work towards commercial objectives.',
+    sourceName: 'Fonds National de lâ€™Emploi (FNE)',
+    sourceUrl: 'https://fnecm.org/offre/J01-OE-2026-001520',
+    verifiedAt: '2026-12-31',
+  },
+]
+
+export default jobs
+]633;D;0]633;A]633;P;Cwd=C:\x5cUsers\x5cATZ COMPUTERS\x5cDesktop\x5cCareerBridge;e45a866f-465b-410a-be63-45a8617c735cPS C:\Users\ATZ COMPUTERS\Desktop\CareerBridge> ]633;B
+]633;D]633;A]633;P;Cwd=C:\x5cUsers\x5cATZ COMPUTERS\x5cDesktop\x5cCareerBridge;e45a866f-465b-410a-be63-45a8617c735cPS C:\Users\ATZ COMPUTERS\Desktop\CareerBridge> ]633;B
+PS>Write-Host "`n========== INDEX.HTML =========="
+
+========== INDEX.HTML ==========
+]633;D;0]633;A]633;P;Cwd=C:\x5cUsers\x5cATZ COMPUTERS\x5cDesktop\x5cCareerBridge;e45a866f-465b-410a-be63-45a8617c735cPS C:\Users\ATZ COMPUTERS\Desktop\CareerBridge> ]633;B
+PS>Get-Content index.html
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>careerbridge</title>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
+]633;D;0]633;A]633;P;Cwd=C:\x5cUsers\x5cATZ COMPUTERS\x5cDesktop\x5cCareerBridge;e45a866f-465b-410a-be63-45a8617c735cPS C:\Users\ATZ COMPUTERS\Desktop\CareerBridge> ]633;B
+]633;D]633;A]633;P;Cwd=C:\x5cUsers\x5cATZ COMPUTERS\x5cDesktop\x5cCareerBridge;e45a866f-465b-410a-be63-45a8617c735cPS C:\Users\ATZ COMPUTERS\Desktop\CareerBridge> ]633;B
+PS>Write-Host "`n========== GIT STATUS =========="
+
+========== GIT STATUS ==========
+]633;D;0]633;A]633;P;Cwd=C:\x5cUsers\x5cATZ COMPUTERS\x5cDesktop\x5cCareerBridge;e45a866f-465b-410a-be63-45a8617c735cPS C:\Users\ATZ COMPUTERS\Desktop\CareerBridge> ]633;B
+PS>git status --short --branch
+
+]633;D;1]633;A]633;P;Cwd=C:\x5cUsers\x5cATZ COMPUTERS\x5cDesktop\x5cCareerBridge;e45a866f-465b-410a-be63-45a8617c735cPS C:\Users\ATZ COMPUTERS\Desktop\CareerBridge> ]633;B
+]633;D]633;A]633;P;Cwd=C:\x5cUsers\x5cATZ COMPUTERS\x5cDesktop\x5cCareerBridge;e45a866f-465b-410a-be63-45a8617c735cPS C:\Users\ATZ COMPUTERS\Desktop\CareerBridge> ]633;B
+PS>Write-Host "`n========== GIT REMOTES =========="
+
+========== GIT REMOTES ==========
+]633;D;0]633;A]633;P;Cwd=C:\x5cUsers\x5cATZ COMPUTERS\x5cDesktop\x5cCareerBridge;e45a866f-465b-410a-be63-45a8617c735cPS C:\Users\ATZ COMPUTERS\Desktop\CareerBridge> ]633;B
+PS>git remote -v
+
+]633;D;1]633;A]633;P;Cwd=C:\x5cUsers\x5cATZ COMPUTERS\x5cDesktop\x5cCareerBridge;e45a866f-465b-410a-be63-45a8617c735cPS C:\Users\ATZ COMPUTERS\Desktop\CareerBridge> ]633;B
+]633;D]633;A]633;P;Cwd=C:\x5cUsers\x5cATZ COMPUTERS\x5cDesktop\x5cCareerBridge;e45a866f-465b-410a-be63-45a8617c735cPS C:\Users\ATZ COMPUTERS\Desktop\CareerBridge> ]633;B
+PS>Write-Host "`n========== RECENT COMMITS =========="
+
+========== RECENT COMMITS ==========
+]633;D;0]633;A]633;P;Cwd=C:\x5cUsers\x5cATZ COMPUTERS\x5cDesktop\x5cCareerBridge;e45a866f-465b-410a-be63-45a8617c735cPS C:\Users\ATZ COMPUTERS\Desktop\CareerBridge> ]633;B
+PS>git log -5 --oneline
+
+]633;D;1]633;A]633;P;Cwd=C:\x5cUsers\x5cATZ COMPUTERS\x5cDesktop\x5cCareerBridge;e45a866f-465b-410a-be63-45a8617c735cPS C:\Users\ATZ COMPUTERS\Desktop\CareerBridge> ]633;B
+]633;D]633;A]633;P;Cwd=C:\x5cUsers\x5cATZ COMPUTERS\x5cDesktop\x5cCareerBridge;e45a866f-465b-410a-be63-45a8617c735cPS C:\Users\ATZ COMPUTERS\Desktop\CareerBridge> ]633;B
+PS>Write-Host "`n========== BUILD TEST =========="
+
+========== BUILD TEST ==========
+]633;D;0]633;A]633;P;Cwd=C:\x5cUsers\x5cATZ COMPUTERS\x5cDesktop\x5cCareerBridge;e45a866f-465b-410a-be63-45a8617c735cPS C:\Users\ATZ COMPUTERS\Desktop\CareerBridge> ]633;B
+PS>npm run build
+
+]633;D;0]633;A]633;P;Cwd=C:\x5cUsers\x5cATZ COMPUTERS\x5cDesktop\x5cCareerBridge;e45a866f-465b-410a-be63-45a8617c735cPS C:\Users\ATZ COMPUTERS\Desktop\CareerBridge> ]633;B
+]633;D]633;A]633;P;Cwd=C:\x5cUsers\x5cATZ COMPUTERS\x5cDesktop\x5cCareerBridge;e45a866f-465b-410a-be63-45a8617c735cPS C:\Users\ATZ COMPUTERS\Desktop\CareerBridge> ]633;B
+PS>Stop-Transcript
+**********************
+Windows PowerShell transcript end
+End time: 20261231165139
+**********************
